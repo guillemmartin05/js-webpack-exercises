@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+form {
+  display: inline-block;
+  text-align: left;
+}
+
+label, input, button {
+  margin: 5px 0;
+  display: block;
+
+}
+#signup {
+  padding: 5px;
+  width: 100%;
+  color: rgb(252, 252, 254);
+  background-color: rgb(5, 116, 55);
+}
+
+#reset {
+  padding: 5px;
+  width: 100%;
+  color: rgb(255, 255, 255);
+  background-color: rgb(205, 8, 8);
+}
